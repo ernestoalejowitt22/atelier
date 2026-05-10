@@ -1,0 +1,56 @@
+# Build artifacts
+build/
+build-*/
+out/
+cmake-build-*/
+_deps/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+*.cbp
+
+# Compiled binaries
+*.o
+*.obj
+*.lo
+*.la
+*.so
+*.so.*
+*.dylib
+*.dll
+*.a
+*.lib
+*.exe
+*.out
+
+# IDE / editor
+.idea/
+.vscode/
+.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Tooling
+compile_commands.json
+.cache/
+.ccls-cache/
+clangd/
+.clangd/
+
+# Coverage
+*.gcda
+*.gcno
+*.gcov
+coverage/
